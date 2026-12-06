@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Put It Away! — A Just a Minute Game</title>
+<meta name="description" content="60 seconds. Put it all away. A daily one-minute sorting game from Just a Minute.">
+<meta property="og:title" content="Put It Away! — Just a Minute ⏱️">
+<meta property="og:description" content="60 seconds. Everything lands in your hands. Can you beat your friends today?">
+<meta property="og:image" content="og.png">
+<meta name="theme-color" content="#F7F5FB">
+<link rel="preload" href="fonts/GlacialIndifference-Regular.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="fonts/GlacialIndifference-Bold.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="app">
+
+  <!-- START SCREEN -->
+  <section id="screen-start" class="screen active" aria-labelledby="t-start">
+    <div class="start-top">
+      <img class="logo" src="logo.png" alt="Just a Minute" width="274" height="71">
+      <span class="daily-pill" id="day-label">Daily #1 · Today</span>
+    </div>
+
+    <div class="start-hero">
+      <h1 id="t-start">Put it away!</h1>
+      <p class="lede">Everything lands in your hands.<br>Tap where it goes before the minute is up.</p>
+
+      <div class="rules-card" aria-label="How to play">
+        <div class="rule-row">
+          <span class="rule-icons">🧦 <span class="rule-arrow">→</span> 🧺</span>
+          <span class="rule-text">Tap the right spot to put it away</span>
+        </div>
+        <div class="rule-divider"></div>
+        <div class="rule-row">
+          <span class="rule-icons">☕ <span class="rule-arrow">→</span> <span class="bonus-chip">+3</span></span>
+          <span class="rule-text">Spot your coffee? Drink it while it’s hot!</span>
+        </div>
+      </div>
+
+      <div id="played-today" class="played-card" hidden>
+        <div class="played-row">
+          <span class="played-label">Today’s score</span>
+          <strong id="played-score">0</strong>
+        </div>
+        <p id="played-rank" class="played-rank"></p>
+        <p class="played-sub">Fresh puzzle tomorrow — practice anytime.</p>
+      </div>
+    </div>
+
+    <div class="start-actions">
+      <button id="btn-start" class="cta primary">Start my minute</button>
+      <button id="btn-card-start" class="cta ghost" hidden>See my scorecard</button>
+      <p class="streak-line" id="streak-start" hidden></p>
+    </div>
+  </section>
+
+  <!-- PLAY SCREEN -->
+  <section id="screen-play" class="screen" aria-label="Game">
+    <header class="hud">
+      <div class="hud-pill hud-time" aria-label="Seconds left">
+        <span class="hud-val" id="time">60</span><span class="hud-unit">s</span>
+      </div>
+      <div class="hud-room" id="scene-name">Kitchen &amp; Laundry</div>
+      <div class="hud-right">
+        <div class="hud-pill hud-score" aria-label="Score">
+          <span class="hud-val" id="score">0</span><span class="hud-unit">pts</span>
+        </div>
+        <button id="btn-sound" class="icon-btn" aria-pressed="false" aria-label="Toggle sound" title="Toggle sound">🔇</button>
+      </div>
+    </header>
+
+    <div class="timebar" aria-hidden="true"><div id="timebar-fill"></div></div>
+
+    <div class="play-stage">
+      <div id="room-toast" class="room-toast" aria-live="polite"></div>
+
+      <div id="item-card" class="item-card">
+        <div id="item" class="item">
+          <div id="item-emoji" class="item-emoji" aria-hidden="true">🧦</div>
+          <div id="item-word" class="item-word">sock</div>
+        </div>
+        <div class="itembar" aria-hidden="true"><div id="itembar-fill"></div></div>
+      </div>
+
+      <div class="slot-area">
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+        <button id="btn-coffee" class="coffee off" tabindex="-1" aria-hidden="true">☕ Drink it while it’s hot! <span>+3</span></button>
+      </div>
+    </div>
+
+    <div id="dests" class="dests" role="group" aria-label="Where does it go?"></div>
+  </section>
+
+  <!-- END / SCORECARD SCREEN -->
+  <section id="screen-end" class="screen" aria-labelledby="t-end">
+    <div id="card" class="scorecard" role="img" aria-label="My Just a Minute scorecard">
+      <div class="card-inner">
+        <img class="card-logo" src="logo.png" alt="Just a Minute" width="274" height="71">
+        <p class="card-date" id="card-date">Sun · Dec 6, 2026 · Daily #48</p>
+
+        <div class="card-score-hero">
+          <p class="card-big"><span id="card-put">0</span><span class="slash">/</span><span id="card-seen">0</span></p>
+          <p class="card-biglabel" id="card-biglabel">things put away</p>
+        </div>
+
+        <p class="card-moment" id="card-moment">✨ Nothing out of place 💪</p>
+
+        <div class="card-rank-box">
+          <p class="card-ranklabel">Your mom brain today</p>
+          <h2 id="t-end" class="card-rank"><span id="card-rank-emoji">🧺</span> <span id="card-rank">Laundry Legend</span></h2>
+          <p class="card-brag" id="card-brag">“Folded it AND put it away. Yes, really.”</p>
+        </div>
+
+        <div class="card-stats">
+          <div><b id="card-score">0</b><span>score</span></div>
+          <div><b id="card-coffee">0</b><span>hot coffees ☕</span></div>
+          <div><b id="card-streak">1</b><span>day streak 🔥</span></div>
+        </div>
+
+        <div class="card-foot">
+          <span class="card-site">justamin.com</span>
+          <span class="card-dot">·</span>
+          <span class="card-play">Put It Away!</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="card-hint">Send it to a friend who needs a laugh 😂</p>
+
+    <div class="end-cta-stack">
+      <button id="btn-challenge" class="cta primary">Challenge a friend 💌</button>
+      <div class="end-actions">
+        <a id="btn-share" class="cta wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <button id="btn-save" class="cta soft">Save image 📸</button>
+      </div>
+    </div>
+
+    <p id="save-msg" class="small save-msg" aria-live="polite"></p>
+    <p id="practice-note" class="small practice-note" hidden>Practice round — today’s official score stays <strong id="kept-score">0</strong>.</p>
+
+    <div class="promo">
+      <p class="promo-kicker">FROM JUST A MINUTE</p>
+      <p class="promo-title">Want a minute just for you, every Tuesday?</p>
+      <p class="promo-text">One short, warm email for busy frum moms — real finds, smart tips, and a smile. 6,800+ readers.</p>
+      <a class="cta promo-cta" href="https://justamin.com" target="_blank" rel="noopener">Get Just a Minute free →</a>
+    </div>
+
+    <p class="closing">You took your minute. Now go hug your kids. 💜</p>
+    <div class="end-links">
+      <button id="btn-practice" class="link-btn">Play again (practice)</button>
+      <span class="link-sep">·</span>
+      <button id="btn-home" class="link-btn">Back to start</button>
+    </div>
+  </section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>

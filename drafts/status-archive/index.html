@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Past Status Posts — Just a Minute</title>
+<meta name="description" content="Browse past Just a Minute WhatsApp Status posts, Amazon finds, laughs, and reader Q&As — all in one calm place.">
+<meta property="og:title" content="Past Status Posts — Just a Minute">
+<meta property="og:description" content="Every Just a Minute WhatsApp Status, organized by week with clickable links.">
+<meta name="theme-color" content="#FAF8FB">
+<link rel="icon" href="assets/mug.png">
+<link rel="preload" href="assets/glacial-regular.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="assets/glacial-bold.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top" id="home-link" aria-label="Just a Minute Status Archive">
+      <img src="assets/jam-logo.png" alt="Just a Minute">
+      <span class="brand-tag">Status Archive</span>
+    </a>
+    <a class="btn-sub" href="https://justamin.com" target="_blank" rel="noopener">Get JAM free</a>
+  </div>
+</header>
+
+<section class="weeks-strip" aria-label="Browse by week">
+  <div class="weeks-inner">
+    <p class="strip-label">Browse by week</p>
+    <div class="weeks-rail" id="weeks-rail" role="tablist" aria-label="Weeks"></div>
+  </div>
+</section>
+
+<main class="main" id="top">
+  <div class="week-head">
+    <p class="kicker" id="week-kicker">THIS WEEK ON STATUS</p>
+    <h1 class="week-title" id="week-title">Nov 8 – 12</h1>
+    <p class="week-sub" id="week-sub">Swipe through every post — all links are clickable.</p>
+  </div>
+
+  <div class="controls">
+    <div class="filters" id="filters" role="group" aria-label="Filter posts">
+      <button class="chip on" data-cat="all" type="button">All</button>
+      <button class="chip" data-cat="deals" type="button">Deals &amp; Links</button>
+      <button class="chip" data-cat="laughs" type="button">Laughs</button>
+      <button class="chip" data-cat="qa" type="button">Q&amp;A</button>
+    </div>
+    <div class="view-toggle" role="group" aria-label="View mode">
+      <button class="vbtn on" id="btn-view-swipe" type="button" aria-pressed="true">Swipe</button>
+      <button class="vbtn" id="btn-view-grid" type="button" aria-pressed="false">Grid</button>
+    </div>
+  </div>
+
+  <!-- SWIPE / CAROUSEL VIEW -->
+  <section class="viewer-wrap" id="viewer-wrap" aria-label="Status carousel">
+    <div class="stage">
+      <button class="nav-arrow prev" id="prev" type="button" aria-label="Previous post">&#8249;</button>
+
+      <div class="card-shell">
+        <div class="card-viewport" id="card-viewport">
+          <div class="track" id="track"></div>
+          <button class="fs-btn" id="fs-btn" type="button" aria-label="Expand full screen" title="Full screen">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+          </button>
+        </div>
+
+        <div class="progress-bar-wrap" id="progress-bars" aria-hidden="true"></div>
+
+        <div class="card-meta">
+          <span class="meta-day" id="meta-day">Sun Nov 8</span>
+          <span class="meta-count" id="meta-count">1 of 17</span>
+        </div>
+
+        <div class="card-caption-box" id="caption-box">
+          <p class="caption-text" id="caption-text"></p>
+          <a class="shop-cta" id="caption-cta" href="#" target="_blank" rel="noopener" hidden></a>
+        </div>
+      </div>
+
+      <button class="nav-arrow next" id="next" type="button" aria-label="Next post">&#8250;</button>
+    </div>
+
+    <button class="back-latest" id="back-latest" type="button" hidden>&larr; Back to latest week</button>
+  </section>
+
+  <!-- GRID VIEW -->
+  <section class="grid-wrap" id="grid-wrap" hidden aria-label="Status grid">
+    <div class="post-grid" id="post-grid"></div>
+  </section>
+
+  <!-- EMPTY FILTER STATE -->
+  <div class="empty-state" id="empty-state" hidden>
+    <p>No posts in this category for <strong id="empty-week">this week</strong>.</p>
+    <button class="chip on" id="btn-reset-filter" type="button">Show all posts</button>
+  </div>
+</main>
+
+<footer class="foot">
+  <img src="assets/jam-logo.png" alt="Just a Minute">
+  <p>Just a minute, just for you · <a href="https://justamin.com" target="_blank" rel="noopener">justamin.com</a></p>
+</footer>
+
+<!-- FULL-SCREEN LIGHTBOX -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Full screen status post">
+  <button class="lb-close" id="lb-close" type="button" aria-label="Close">&times;</button>
+  <button class="nav-arrow prev lb-prev" id="lb-prev" type="button" aria-label="Previous">&#8249;</button>
+  <div class="lb-inner" id="lb-inner"></div>
+  <button class="nav-arrow next lb-next" id="lb-next" type="button" aria-label="Next">&#8250;</button>
+</div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

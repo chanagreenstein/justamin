@@ -1,0 +1,443 @@
+{
+  "weeks": [
+    {
+      "id": "nov8",
+      "label": "Nov 8",
+      "range": "Nov 8 – 12",
+      "cover": "img/nov8-house-00-cover.jpg",
+      "posts": [
+        {
+          "day": "Sun Nov 8",
+          "src": "img/nov8-sun-book.jpg",
+          "cap": "From Sunday night's Yerushalayim book series 📖",
+          "cat": "deals",
+          "link": "https://www.amazon.com/dp/1680254219?tag=jamstatus-20",
+          "linkLabel": "Shop on Amazon · $35.00"
+        },
+        {
+          "day": "Mon Nov 9",
+          "src": "img/nov8-mon-ask.jpg",
+          "cap": "Chanukah is coming! 🕎 What's your fave? Table decor, gifts for the kids, games the whole family loves. Reply and tell us, we're putting together the ultimate Chanukah guide 👇🏻",
+          "cat": "qa"
+        },
+        {
+          "day": "Mon Nov 9",
+          "src": "img/nov8-mon-teaser.jpg",
+          "cap": "Tomorrow in JAM 💜 Something good is on its way 👀 Not getting it yet? Sign up free: justamin.com",
+          "cat": "deals",
+          "link": "https://justamin.com",
+          "linkLabel": "Sign up free: justamin.com"
+        },
+        {
+          "day": "Tue Nov 10",
+          "src": "img/nov8-house-00-cover.jpg",
+          "cap": "Amazon house finds that earned their spot 🏠 All from our own orders 👇",
+          "cat": "notes"
+        },
+        {
+          "day": "Tue Nov 10",
+          "src": "img/nov8-house-00b-your-best-find-question.jpg",
+          "cap": "What's YOUR best Amazon house find? Reply and tell me 👇",
+          "cat": "qa"
+        },
+        {
+          "day": "Tue Nov 10",
+          "src": "img/nov8-house-01-fridge-bins.jpg",
+          "cap": "iDesign stackable fridge bins. The fridge actually stays organized now.",
+          "cat": "deals",
+          "link": "https://www.amazon.com/dp/B0F5BVX7HM?tag=jamstatus-20",
+          "linkLabel": "Shop on Amazon · $18.69"
+        },
+        {
+          "day": "Tue Nov 10",
+          "src": "img/nov8-house-02-bag-organizer.jpg",
+          "cap": "iDesign sandwich bag organizer. Every box of bags, lined up in one drawer.",
+          "cat": "deals",
+          "link": "https://www.amazon.com/dp/B0CRSXQVSH?tag=jamstatus-20",
+          "linkLabel": "Shop on Amazon · $19.99"
+        },
+        {
+          "day": "Tue Nov 10",
+          "src": "img/nov8-house-03-stackable-drawers.jpg",
+          "cap": "Delamu stackable drawers. Little drawers for all the little stuff.",
+          "cat": "deals",
+          "link": "https://www.amazon.com/dp/B0F4QD81QW?tag=jamstatus-20",
+          "linkLabel": "Shop on Amazon · $29.99"
+        },
+        {
+          "day": "Tue Nov 10",
+          "src": "img/nov8-house-04-closet-shelves.jpg",
+          "cap": "Hanging closet shelves. Five shelves, zero floor space.",
+          "cat": "deals",
+          "link": "https://www.amazon.com/dp/B0GW8KYDH3?tag=jamstatus-20",
+          "linkLabel": "Shop on Amazon · $9.99"
+        },
+        {
+          "day": "Tue Nov 10",
+          "src": "img/nov8-house-05-label-maker.jpg",
+          "cap": "Phomemo label maker. Bins, jars, kids' stuff, everything gets a label.",
+          "cat": "deals",
+          "link": "https://www.amazon.com/dp/B08FC928LG?tag=jamstatus-20",
+          "linkLabel": "Shop on Amazon · $15.99"
+        },
+        {
+          "day": "Tue Nov 10",
+          "src": "img/nov8-house-06-slim-hamper.jpg",
+          "cap": "Slim laundry hamper with a lid. Fits the narrowest corner.",
+          "cat": "deals",
+          "link": "https://www.amazon.com/dp/B0CMZJ65WJ?tag=jamstatus-20",
+          "linkLabel": "Shop on Amazon · $16.18"
+        },
+        {
+          "day": "Tue Nov 10",
+          "src": "img/nov8-house-07-sorter-hamper.jpg",
+          "cap": "SONGMICS 2-section hamper. Darks and lights get sorted as they go in.",
+          "cat": "deals",
+          "link": "https://www.amazon.com/dp/B0GJ3L6PVF?tag=jamstatus-20",
+          "linkLabel": "Shop on Amazon · $23.74"
+        },
+        {
+          "day": "Tue Nov 10",
+          "src": "img/nov8-house-08-tp-holder-set.jpg",
+          "cap": "Toilet paper holder + towel ring set. A matching set makes every bathroom look done.",
+          "cat": "deals",
+          "link": "https://www.amazon.com/dp/B0F7QTMYBC?tag=jamstatus-20",
+          "linkLabel": "Shop on Amazon · $22.99"
+        },
+        {
+          "day": "Tue Nov 10",
+          "src": "img/nov8-house-09-microfiber-cloths.jpg",
+          "cap": "Microfiber cloths in 10 colors. One color per room, no more mixing up the bathroom one 😅",
+          "cat": "deals",
+          "link": "https://www.amazon.com/dp/B0FQ5Q1BH7?tag=jamstatus-20",
+          "linkLabel": "Shop on Amazon · $5.49"
+        },
+        {
+          "day": "Tue Nov 10",
+          "src": "img/nov8-house-10-folex.jpg",
+          "cap": "FOLEX carpet spot remover. For the stains you'd already given up on.",
+          "cat": "deals",
+          "link": "https://www.amazon.com/dp/B0915C8DB6?tag=jamstatus-20",
+          "linkLabel": "Shop on Amazon · $22.99"
+        },
+        {
+          "day": "Tue Nov 10",
+          "src": "img/nov8-house-11-plunger.jpg",
+          "cap": "Clorox plunger with the hideaway caddy. Not cute, very necessary.",
+          "cat": "deals",
+          "link": "https://www.amazon.com/dp/B00P7VW2H6?tag=jamstatus-20",
+          "linkLabel": "Shop on Amazon · $13.97"
+        },
+        {
+          "day": "Tue Nov 10",
+          "src": "img/nov8-house-12-silver-polish.jpg",
+          "cap": "Hagerty silver polish. Shabbos silver, shining again ✨",
+          "cat": "deals",
+          "link": "https://www.amazon.com/dp/B0000YRT1Y?tag=jamstatus-20",
+          "linkLabel": "Shop on Amazon · $8.99"
+        }
+      ]
+    },
+    {
+      "id": "nov1",
+      "label": "Nov 1",
+      "range": "Nov 1 – 6",
+      "cover": "img/nov1-02.jpg",
+      "posts": [
+        {
+          "day": "Sun Nov 1",
+          "src": "img/nov1-02.jpg",
+          "w": 600,
+          "h": 750,
+          "cap": "Moms everywhere trying to get anything done while their kids are at home 😂",
+          "reel": true,
+          "cat": "laughs"
+        },
+        {
+          "day": "Mon Nov 2",
+          "src": "img/nov1-04.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "And somehow they’re still going way past bedtime 😅",
+          "cat": "laughs"
+        },
+        {
+          "day": "Tue Nov 3",
+          "src": "img/nov1-05.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "Answer anonymously here 👇🏻",
+          "ask": true,
+          "cat": "qa",
+          "link": "https://justamin.com/wondering",
+          "linkLabel": "Answer anonymously"
+        }
+      ]
+    },
+    {
+      "id": "oct25",
+      "label": "Oct 25",
+      "range": "Oct 25 – 30",
+      "cover": "img/oct25-11.jpg",
+      "posts": [
+        {
+          "day": "Mon Oct 26",
+          "src": "img/oct25-01.jpg",
+          "w": 720,
+          "h": 293,
+          "cap": "",
+          "cat": "notes"
+        },
+        {
+          "day": "Mon Oct 26",
+          "text": "Some deals I’m personally eyeing 👀",
+          "intro": true,
+          "cat": "deals"
+        },
+        {
+          "day": "Mon Oct 26",
+          "text": "Tried and True ✅\nFrida 3-Step Cradle Cap System\n4.5 ⭐ from 31k+ reviews. Lowest price all year, $9.29 (45% off)",
+          "img": "img/oct25-deal3.jpg",
+          "link": "https://amzn.to/47Ls82e",
+          "cat": "deals",
+          "linkLabel": "Shop on Amazon"
+        },
+        {
+          "day": "Mon Oct 26",
+          "text": "Burt’s Bees softest, pretty PJs 😍\nAs low as $8.65 (61% off), depending on size/print",
+          "img": "img/oct25-deal2.jpg",
+          "link": "https://amzn.to/4BsCQIr",
+          "cat": "deals",
+          "linkLabel": "Shop on Amazon"
+        },
+        {
+          "day": "Mon Oct 26",
+          "src": "img/oct25-05.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "KitchenAid silicone oven mitts, top quality and pretty too 😄 $15.99 (54% off)",
+          "cat": "deals"
+        },
+        {
+          "day": "Mon Oct 26",
+          "text": "Cozy memory foam slippers season is here ☁️\nGreat price! $13.97 (61% off)",
+          "img": "img/oct25-deal5.jpg",
+          "link": "https://amzn.to/4i6nj9I",
+          "cat": "deals",
+          "linkLabel": "Shop on Amazon"
+        },
+        {
+          "day": "Mon Oct 26",
+          "src": "img/oct25-07.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "",
+          "cat": "notes"
+        },
+        {
+          "day": "Tue Oct 27",
+          "src": "img/oct25-09.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "Answer anonymously 👇🏻",
+          "ask": true,
+          "cat": "qa",
+          "link": "https://justamin.com/wondering",
+          "linkLabel": "Answer anonymously"
+        },
+        {
+          "day": "Tue Oct 27",
+          "src": "img/oct25-10.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "JAM 94 is out 💜 Bubble space for your kids, the tomato paste hack, and a video that’ll make you laugh.",
+          "cat": "notes"
+        },
+        {
+          "day": "Thu Oct 29",
+          "src": "img/oct25-11.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "TONIGHT 9 PM 🛒 Ring It Up! Can you guess the total of a whole cart? $5 gift card 🎁",
+          "cat": "deals"
+        },
+        {
+          "day": "Thu Oct 29",
+          "src": "img/oct25-12.jpg",
+          "w": 560,
+          "h": 402,
+          "cap": "It’s the season! Keep track on the bottle so you know when you gave meds.",
+          "cat": "notes"
+        },
+        {
+          "day": "Thu Oct 29",
+          "src": "img/oct25-13.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "",
+          "cat": "notes"
+        },
+        {
+          "day": "Thu Oct 29",
+          "src": "img/oct25-14.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "No more sticky, lost med cups",
+          "cat": "notes"
+        },
+        {
+          "day": "Thu Oct 29",
+          "src": "img/oct25-15.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "Seriously lifechanging. Helps stuffy babies eat, sleep, and breathe easy.",
+          "cat": "notes"
+        },
+        {
+          "day": "Thu Oct 29",
+          "src": "img/oct25-16.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "Temp check without waking them",
+          "cat": "notes"
+        },
+        {
+          "day": "Thu Oct 29",
+          "src": "img/oct25-17.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "So important!",
+          "cat": "notes"
+        },
+        {
+          "day": "Thu Oct 29",
+          "src": "img/oct25-18.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "Clear little chests and coughs",
+          "cat": "notes"
+        },
+        {
+          "day": "Thu Oct 29",
+          "src": "img/oct25-19.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "We hope not to need, but make sure you have the basics.",
+          "cat": "notes"
+        },
+        {
+          "day": "Thu Oct 29",
+          "src": "img/oct25-20.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "For easier nights",
+          "cat": "notes"
+        },
+        {
+          "day": "Thu Oct 29",
+          "src": "img/oct25-21.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "Tried and True ✅ Definitely softer!",
+          "cat": "notes"
+        },
+        {
+          "day": "Thu Oct 29",
+          "src": "img/oct25-22.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "Soft tissues are a must for cold season",
+          "cat": "notes"
+        },
+        {
+          "day": "Thu Oct 29",
+          "src": "img/oct25-23.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "Germ patrol for every doorknob",
+          "cat": "notes"
+        },
+        {
+          "day": "Thu Oct 29",
+          "src": "img/oct25-24.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "🛒 RING IT UP! 🛒 Can you guess the TOTAL cost of this whole cart?",
+          "cat": "qa"
+        },
+        {
+          "day": "Thu Oct 29",
+          "src": "img/oct25-25.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "",
+          "cat": "notes"
+        },
+        {
+          "day": "Thu Oct 29",
+          "src": "img/oct25-26.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "Mazel tov! 🎉 Thanks for playing, everyone 💜",
+          "cat": "notes"
+        },
+        {
+          "day": "Fri Oct 30",
+          "src": "img/oct25-27.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "Good Shabbos 🤍",
+          "cat": "notes"
+        }
+      ]
+    },
+    {
+      "id": "oct18",
+      "label": "Oct 18",
+      "range": "Oct 18 – 23",
+      "cover": "img/oct18-01.jpg",
+      "posts": [
+        {
+          "day": "Tue Oct 20",
+          "src": "img/oct18-01.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "",
+          "cat": "notes"
+        },
+        {
+          "day": "Tue Oct 20",
+          "src": "img/oct18-02.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "",
+          "cat": "notes"
+        },
+        {
+          "day": "Wed Oct 21",
+          "src": "img/oct18-03.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "",
+          "cat": "notes"
+        },
+        {
+          "day": "Thu Oct 22",
+          "src": "img/oct18-04.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "",
+          "cat": "notes"
+        },
+        {
+          "day": "Thu Oct 22",
+          "src": "img/oct18-05.jpg",
+          "w": 720,
+          "h": 1280,
+          "cap": "",
+          "cat": "notes"
+        }
+      ]
+    }
+  ]
+}
