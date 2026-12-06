@@ -1,0 +1,359 @@
+
+/* Ensure Squarespace section content-wrappers never stay hidden at opacity: 0 without SQS JS */
+.page-section .content-wrapper,
+.page-section .fluid-engine,
+.page-section .sqs-block,
+.page-section .list-item {
+  opacity: 1 !important;
+}
+/* ==========================================================================
+   Just a Minute — Sitewide UX & Design Polish
+   Restores brand colors, slims navbars, elevates testimonials,
+   refines subtle tagline footer, and fixes Squarespace layout quirks.
+   ========================================================================== */
+
+:root {
+  --jam-navy: #133C55;
+  --jam-mauve: #827081;
+  --jam-mauve-dark: #5B4D5C;
+  --jam-lavender: #E7E6F7;
+  --jam-lavender-soft: #F4F3FB;
+  --jam-blush: #E3D0D8;
+  --jam-gold: #755C1B;
+  --jam-sand: #C49A6C;
+}
+
+html, body {
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* --------------------------------------------------------------------------
+   1. SLIM, BREATHABLE HEADER / NAV BAR (ALL PAGES)
+   -------------------------------------------------------------------------- */
+
+/* Standard Squarespace <header> (Drop pages, etc.) */
+header.header {
+  min-height: 0 !important;
+}
+header.header .header-announcement-bar-wrapper {
+  padding-top: 10px !important;
+  padding-bottom: 10px !important;
+  padding-left: clamp(16px, 4vw, 44px) !important;
+  padding-right: clamp(16px, 4vw, 44px) !important;
+}
+header.header .header-title-logo img {
+  max-height: 38px !important;
+  width: auto !important;
+  object-fit: contain;
+}
+@media (max-width: 767px) {
+  header.header .header-announcement-bar-wrapper {
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+  }
+  header.header .header-title-logo img {
+    max-height: 32px !important;
+  }
+}
+
+/* Logo-only top bar <section> on regular JAM pages (index, subscribe-to-jam, woohoo, etc.) */
+section.page-section[data-jam-topbar="true"] {
+  min-height: 0 !important;
+  height: auto !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  border-bottom: 1px solid rgba(130, 112, 129, 0.14);
+}
+section.page-section[data-jam-topbar="true"] .section-divider-display {
+  display: none !important;
+}
+section.page-section[data-jam-topbar="true"] .content-wrapper {
+  padding-top: 11px !important;
+  padding-bottom: 11px !important;
+  padding-left: clamp(18px, 4vw, 48px) !important;
+  padding-right: clamp(18px, 4vw, 48px) !important;
+  min-height: 0 !important;
+}
+section.page-section[data-jam-topbar="true"] .fluid-engine {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  min-height: 0 !important;
+  grid-template-rows: none !important;
+  grid-template-columns: none !important;
+  row-gap: 0 !important;
+  column-gap: 0 !important;
+}
+section.page-section[data-jam-topbar="true"] .fe-block {
+  grid-area: auto !important;
+  width: auto !important;
+  height: auto !important;
+}
+section.page-section[data-jam-topbar="true"] .sqs-block,
+section.page-section[data-jam-topbar="true"] .sqs-block-content,
+section.page-section[data-jam-topbar="true"] .sqs-block-image-figure,
+section.page-section[data-jam-topbar="true"] .fluid-image-container,
+section.page-section[data-jam-topbar="true"] .content-fit {
+  position: static !important;
+  width: auto !important;
+  height: auto !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  min-height: 0 !important;
+}
+section.page-section[data-jam-topbar="true"] .fluid-image-container img {
+  position: static !important;
+  height: 34px !important;
+  width: auto !important;
+  max-width: 210px !important;
+  object-fit: contain !important;
+  display: block !important;
+}
+@media (max-width: 767px) {
+  section.page-section[data-jam-topbar="true"] .content-wrapper {
+    padding-top: 9px !important;
+    padding-bottom: 9px !important;
+  }
+  section.page-section[data-jam-topbar="true"] .fluid-engine {
+    justify-content: center !important;
+  }
+  section.page-section[data-jam-topbar="true"] .fluid-image-container img {
+    height: 30px !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. LARGER, CLEANER TESTIMONIALS (EDITORIAL GRID + GENEROUS BREATHING ROOM)
+   -------------------------------------------------------------------------- */
+section.user-items-list-section[data-jam-testimonials="true"] {
+  padding-top: 12px !important;
+  padding-bottom: 12px !important;
+}
+section.user-items-list-section[data-jam-testimonials="true"] .user-items-list {
+  padding-top: 36px !important;
+  padding-bottom: 36px !important;
+  padding-left: clamp(20px, 5vw, 56px) !important;
+  padding-right: clamp(20px, 5vw, 56px) !important;
+}
+section.user-items-list-section[data-jam-testimonials="true"] .user-items-list-simple {
+  max-width: 1140px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 24px 32px !important;
+  align-items: start !important;
+}
+/* 4-item testimonial strip looks best as a balanced 2x2 grid on desktop */
+section.user-items-list-section[data-jam-testimonials="true"][data-jam-quote-count="4"] .user-items-list-simple {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  max-width: 980px !important;
+  gap: 26px 40px !important;
+}
+@media (max-width: 900px) {
+  section.user-items-list-section[data-jam-testimonials="true"] .user-items-list-simple {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 20px 24px !important;
+  }
+}
+@media (max-width: 600px) {
+  section.user-items-list-section[data-jam-testimonials="true"] .user-items-list {
+    padding-top: 28px !important;
+    padding-bottom: 28px !important;
+  }
+  section.user-items-list-section[data-jam-testimonials="true"] .user-items-list-simple,
+  section.user-items-list-section[data-jam-testimonials="true"][data-jam-quote-count="4"] .user-items-list-simple {
+    grid-template-columns: 1fr !important;
+    gap: 18px !important;
+  }
+}
+section.user-items-list-section[data-jam-testimonials="true"] .list-item {
+  background: rgba(231, 230, 247, 0.28);
+  border-left: 3px solid rgba(130, 112, 129, 0.35);
+  border-radius: 0 12px 12px 0;
+  padding: 18px 20px !important;
+  margin: 0 !important;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex !important;
+  align-items: center;
+}
+section.user-items-list-section[data-jam-testimonials="true"] .list-item-content {
+  width: 100% !important;
+  margin: 0 !important;
+}
+section.user-items-list-section[data-jam-testimonials="true"] .list-item-content__description,
+section.user-items-list-section[data-jam-testimonials="true"] .list-item-content__description p {
+  font-size: clamp(1.03rem, 1.15vw, 1.16rem) !important;
+  line-height: 1.58 !important;
+  color: var(--jam-mauve-dark) !important;
+  font-weight: 400 !important;
+  margin: 0 !important;
+  letter-spacing: 0.005em;
+}
+
+/* --------------------------------------------------------------------------
+   3. HOMEPAGE SIGNUP SECTION CLEAN FLOW (NO MOBILE GAP, NO BUTTON WRAP)
+   -------------------------------------------------------------------------- */
+section.page-section[data-jam-signup-section="true"] {
+  min-height: 0 !important;
+}
+section.page-section[data-jam-signup-section="true"] .content-wrapper {
+  padding-top: clamp(40px, 5vw, 60px) !important;
+  padding-bottom: clamp(40px, 5vw, 60px) !important;
+  padding-left: clamp(20px, 4vw, 40px) !important;
+  padding-right: clamp(20px, 4vw, 40px) !important;
+}
+section.page-section[data-jam-signup-section="true"] .fluid-engine {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 20px !important;
+  max-width: 680px !important;
+  margin: 0 auto !important;
+  grid-template-rows: none !important;
+  grid-template-columns: none !important;
+}
+section.page-section[data-jam-signup-section="true"] .fe-block {
+  grid-area: auto !important;
+  width: 100% !important;
+  max-width: 560px !important;
+  height: auto !important;
+  display: flex !important;
+  justify-content: center !important;
+}
+/* Order: heading first, form second, "See previous emails" third */
+section.page-section[data-jam-signup-section="true"] .fe-block[data-jam-role="signup-heading"] {
+  order: 1;
+  max-width: 640px !important;
+}
+section.page-section[data-jam-signup-section="true"] .fe-block[data-jam-role="signup-form"] {
+  order: 2;
+  max-width: 480px !important;
+}
+section.page-section[data-jam-signup-section="true"] .fe-block[data-jam-role="signup-cta"] {
+  order: 3;
+  width: auto !important;
+  margin-top: 4px;
+}
+section.page-section[data-jam-signup-section="true"] .sqs-block,
+section.page-section[data-jam-signup-section="true"] .sqs-block-content {
+  width: 100%;
+  padding: 0 !important;
+}
+section.page-section[data-jam-signup-section="true"] iframe.beehiiv-embed {
+  height: 260px !important;
+  min-height: 200px !important;
+  width: 100% !important;
+  display: block;
+}
+section.page-section[data-jam-signup-section="true"] .fe-block[data-jam-role="signup-heading"] p {
+  font-size: clamp(1.2rem, 1.8vw, 1.42rem) !important;
+  line-height: 1.4 !important;
+  text-align: center !important;
+  margin: 0 !important;
+}
+
+/* --------------------------------------------------------------------------
+   4. BUTTONS, AUDIO PLAYERS & GENERAL POLISH ACROSS ALL 36 PAGES
+   -------------------------------------------------------------------------- */
+.sqs-block-button-element,
+a.sqs-button-element--primary,
+a.sqs-button-element--secondary,
+a.sqs-button-element--tertiary {
+  white-space: nowrap !important;
+  padding: 13px 30px !important;
+  min-height: 46px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  line-height: 1.25 !important;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, opacity 0.16s ease !important;
+  border-radius: 10px !important;
+}
+.sqs-block-button-element:hover,
+a.sqs-button-element--primary:hover,
+a.sqs-button-element--secondary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(19, 60, 85, 0.16);
+}
+@media (max-width: 480px) {
+  .sqs-block-button-element,
+  a.sqs-button-element--primary,
+  a.sqs-button-element--secondary {
+    white-space: normal !important;
+    text-align: center !important;
+  }
+}
+
+/* Crisp audio players on talk pages */
+audio {
+  width: 100%;
+  max-width: 520px;
+  border-radius: 12px;
+  display: block;
+  margin: 8px auto;
+}
+
+/* --------------------------------------------------------------------------
+   5. SUBTLE, REFINED TAGLINE FOOTER (ALL PAGES)
+   -------------------------------------------------------------------------- */
+footer.jam-subtle-footer {
+  background: var(--jam-lavender-soft);
+  border-top: 1px solid rgba(130, 112, 129, 0.14);
+  padding: 28px 20px 24px;
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+footer.jam-subtle-footer .jam-footer-inner {
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+footer.jam-subtle-footer .jam-footer-logo-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  opacity: 0.88;
+  transition: opacity 0.18s ease;
+}
+footer.jam-subtle-footer .jam-footer-logo-link:hover {
+  opacity: 1;
+}
+footer.jam-subtle-footer .jam-footer-logo {
+  height: 44px;
+  width: auto;
+  max-width: 210px;
+  display: block;
+  object-fit: contain;
+}
+footer.jam-subtle-footer .jam-footer-email {
+  font-family: 'Glacial Indifference', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+  color: rgba(130, 112, 129, 0.82);
+  text-decoration: none;
+  transition: color 0.16s ease;
+}
+footer.jam-subtle-footer .jam-footer-email:hover {
+  color: var(--jam-navy);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 600px) {
+  footer.jam-subtle-footer {
+    padding: 24px 16px 20px;
+  }
+  footer.jam-subtle-footer .jam-footer-logo {
+    height: 38px;
+  }
+}
