@@ -125,42 +125,47 @@ section.page-section[data-jam-topbar="true"] .fluid-image-container img {
 }
 
 /* --------------------------------------------------------------------------
-   2. BORDERLESS EDITORIAL HORIZONTAL-SCROLLING TESTIMONIALS
+   2. BORDERLESS EDITORIAL SCROLL-DRIVEN HORIZONTAL TESTIMONIALS
+   Static at rest; vertical scroll smoothly slides testimonials left until
+   the final quote is fully revealed, then normal vertical scrolling resumes.
    -------------------------------------------------------------------------- */
-@keyframes jam-testimonials-marquee {
-  0% {
-    transform: translate3d(0, 0, 0);
-  }
-  100% {
-    transform: translate3d(-50%, 0, 0);
-  }
-}
-
 section.user-items-list-section[data-jam-testimonials="true"] {
+  display: block !important;
   padding-top: 0 !important;
   padding-bottom: 0 !important;
   min-height: 0 !important;
-  overflow: hidden !important;
+  overflow: visible !important;
+  overflow-x: clip !important;
+  position: relative !important;
 }
 section.user-items-list-section[data-jam-testimonials="true"] .section-divider-display {
   display: none !important;
 }
 section.user-items-list-section[data-jam-testimonials="true"] .content-wrapper {
-  padding-top: 0 !important;
-  padding-bottom: 0 !important;
-  padding-left: 0 !important;
-  padding-right: 0 !important;
+  position: sticky !important;
+  top: 28vh;
+  display: block !important;
+  padding: 0 !important;
+  width: 100% !important;
   max-width: 100% !important;
+  box-sizing: border-box !important;
+  z-index: 2;
+}
+section.user-items-list-section[data-jam-testimonials="true"] .content {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: clamp(24px, 3.6vw, 40px) 0 clamp(20px, 3vw, 32px) !important;
+  box-sizing: border-box !important;
 }
 section.user-items-list-section[data-jam-testimonials="true"] .user-items-list {
-  padding: clamp(22px, 3.2vw, 34px) 0 !important;
+  padding: 0 !important;
   margin: 0 !important;
   width: 100% !important;
   max-width: 100% !important;
   overflow: hidden !important;
   position: relative;
-  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 7%, #000 93%, transparent 100%);
-  mask-image: linear-gradient(to right, transparent 0%, #000 7%, #000 93%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 3%, #000 97%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 3%, #000 97%, transparent 100%);
 }
 section.user-items-list-section[data-jam-testimonials="true"] .user-items-list-simple {
   display: flex !important;
@@ -168,36 +173,29 @@ section.user-items-list-section[data-jam-testimonials="true"] .user-items-list-s
   flex-wrap: nowrap !important;
   align-items: center !important;
   grid-template-columns: none !important;
+  grid-gap: 0 !important;
   gap: 0 !important;
   width: max-content !important;
   max-width: none !important;
   margin: 0 !important;
-  padding: 0 !important;
+  padding: 0 clamp(24px, 5vw, 72px) !important;
   list-style: none !important;
   will-change: transform;
-  animation: jam-testimonials-marquee 44s linear infinite;
-}
-section.user-items-list-section[data-jam-testimonials="true"][data-jam-quote-count="4"] .user-items-list-simple {
-  animation-duration: 38s;
-}
-section.user-items-list-section[data-jam-testimonials="true"] .user-items-list:hover .user-items-list-simple,
-section.user-items-list-section[data-jam-testimonials="true"] .user-items-list:focus-within .user-items-list-simple,
-section.user-items-list-section[data-jam-testimonials="true"] .user-items-list:active .user-items-list-simple {
-  animation-play-state: paused;
+  transform: translate3d(0, 0, 0);
+  animation: none !important;
 }
 section.user-items-list-section[data-jam-testimonials="true"] .list-item {
   flex: 0 0 auto !important;
-  width: auto !important;
-  min-width: 190px;
-  max-width: 350px;
+  width: clamp(300px, 31vw, 430px) !important;
+  min-width: 0 !important;
+  max-width: none !important;
   background: transparent !important;
   border: none !important;
   border-radius: 0 !important;
   box-shadow: none !important;
-  padding: 4px clamp(26px, 3.2vw, 42px) !important;
+  padding: 10px clamp(24px, 3vw, 44px) !important;
   margin: 0 !important;
-  height: auto !important;
-  box-sizing: border-box;
+  box-sizing: border-box !important;
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
@@ -210,8 +208,11 @@ section.user-items-list-section[data-jam-testimonials="true"] .list-item::after 
   top: 50%;
   transform: translateY(-50%);
   width: 1px;
-  height: 26px;
+  height: 28px;
   background: rgba(130, 112, 129, 0.24);
+}
+section.user-items-list-section[data-jam-testimonials="true"] .list-item:last-child::after {
+  display: none !important;
 }
 section.user-items-list-section[data-jam-testimonials="true"] .list-item-content {
   width: 100% !important;
@@ -221,7 +222,7 @@ section.user-items-list-section[data-jam-testimonials="true"] .list-item-content
 section.user-items-list-section[data-jam-testimonials="true"] .list-item-content__description,
 section.user-items-list-section[data-jam-testimonials="true"] .list-item-content__description p {
   font-size: clamp(1.06rem, 1.3vw, 1.2rem) !important;
-  line-height: 1.5 !important;
+  line-height: 1.55 !important;
   color: var(--jam-navy) !important;
   font-weight: 400 !important;
   font-style: italic;
@@ -229,18 +230,62 @@ section.user-items-list-section[data-jam-testimonials="true"] .list-item-content
   letter-spacing: 0.005em;
   text-align: center !important;
 }
+/* Subtle progress indicator below testimonial strip */
+.jam-t-progress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: clamp(16px, 2.2vw, 24px);
+  padding: 0 24px;
+}
+.jam-t-progress-bar {
+  width: clamp(72px, 12vw, 120px);
+  height: 2px;
+  background: rgba(130, 112, 129, 0.18);
+  border-radius: 999px;
+  overflow: hidden;
+  position: relative;
+}
+.jam-t-progress-fill {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, var(--jam-sand), var(--jam-mauve));
+  border-radius: 999px;
+  transform-origin: left center;
+  transform: scaleX(0);
+  will-change: transform;
+}
+.jam-t-progress-dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.jam-t-progress-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: rgba(130, 112, 129, 0.26);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.jam-t-progress-dot.is-active {
+  background: var(--jam-navy);
+  transform: scale(1.25);
+}
 @media (max-width: 600px) {
+  section.user-items-list-section[data-jam-testimonials="true"] .content {
+    padding: 20px 0 18px !important;
+  }
   section.user-items-list-section[data-jam-testimonials="true"] .user-items-list {
-    padding: 18px 0 !important;
-    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 95%, transparent 100%);
-    mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 95%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 3%, #000 97%, transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0%, #000 3%, #000 97%, transparent 100%);
   }
   section.user-items-list-section[data-jam-testimonials="true"] .user-items-list-simple {
-    animation-duration: 36s;
+    padding: 0 24px !important;
   }
   section.user-items-list-section[data-jam-testimonials="true"] .list-item {
-    max-width: 280px;
-    padding: 4px 24px !important;
+    width: 280px !important;
+    padding: 6px 22px !important;
   }
   section.user-items-list-section[data-jam-testimonials="true"] .list-item-content__description,
   section.user-items-list-section[data-jam-testimonials="true"] .list-item-content__description p {
@@ -248,16 +293,27 @@ section.user-items-list-section[data-jam-testimonials="true"] .list-item-content
   }
 }
 @media (prefers-reduced-motion: reduce) {
+  section.user-items-list-section[data-jam-testimonials="true"] {
+    height: auto !important;
+  }
+  section.user-items-list-section[data-jam-testimonials="true"] .content-wrapper {
+    position: static !important;
+  }
   section.user-items-list-section[data-jam-testimonials="true"] .user-items-list {
     overflow-x: auto !important;
     -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
     -webkit-mask-image: none;
     mask-image: none;
   }
   section.user-items-list-section[data-jam-testimonials="true"] .user-items-list-simple {
     animation: none !important;
+    transform: none !important;
   }
-  section.user-items-list-section[data-jam-testimonials="true"] .list-item[data-jam-clone="true"] {
+  section.user-items-list-section[data-jam-testimonials="true"] .list-item {
+    scroll-snap-align: center;
+  }
+  .jam-t-progress {
     display: none !important;
   }
 }
