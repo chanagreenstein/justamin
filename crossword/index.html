@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Family Chanuka Crossword Generator — Just a Minute</title>
+  <meta name="description" content="Turn your family's inside jokes, nicknames, and favorite moments into a printable Chanuka party crossword puzzle in minutes — free from Just a Minute." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-print-mode="blank">
+  <!-- Screen Header -->
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <a href="https://justamin.com/" class="brand-link" aria-label="Just a Minute Home">
+        <span class="brand-pill">JUST A MINUTE</span>
+        <span class="brand-divider" aria-hidden="true">//</span>
+        <span class="brand-sub">Family Crossword</span>
+      </a>
+      <nav class="header-nav" aria-label="Primary">
+        <a href="https://chanuka.justamin.com/" class="nav-link" target="_blank" rel="noopener">100 Chanuka Games</a>
+        <a href="https://justamin.com/" class="nav-cta" target="_blank" rel="noopener">Join the Newsletter</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Hero Section -->
+    <section class="hero no-print" aria-labelledby="hero-title">
+      <div class="hero-badge">Free Chanuka Party Tool • Ready in 10 Minutes</div>
+      <h1 id="hero-title">Family Chanuka Crossword Generator</h1>
+      <p class="hero-subtitle">
+        Turn inside jokes, family nicknames, and favorite memories into a custom printable crossword puzzle for your Chanuka party — zero design skills needed.
+      </p>
+      <div class="hero-actions">
+        <button type="button" id="btn-load-sample" class="btn btn-gold">
+          ✨ Load Sample Family Puzzle
+        </button>
+        <button type="button" id="btn-clear-all" class="btn btn-ghost">
+          Clear All
+        </button>
+      </div>
+    </section>
+
+    <!-- Step 1: Title & Pro Tips -->
+    <section class="card builder-card no-print" aria-labelledby="step1-heading">
+      <div class="card-header-row">
+        <div>
+          <span class="step-label">Step 1</span>
+          <h2 id="step1-heading">Name Your Family Puzzle</h2>
+        </div>
+      </div>
+
+      <div class="title-field-wrap">
+        <label for="puzzle-title" class="field-label">Puzzle Title</label>
+        <input
+          type="text"
+          id="puzzle-title"
+          class="text-input title-input"
+          value="The Greenstein Family Chanuka Crossword"
+          placeholder="The [Your Family] Chanuka Crossword"
+          maxlength="80"
+        />
+      </div>
+
+      <div class="pro-tip-box" role="note">
+        <span class="pro-tip-icon" aria-hidden="true">💡</span>
+        <p>
+          <strong>Pro tip:</strong> Use family nicknames, inside jokes, favorite foods, or funny moments — nicknames make it way harder (and funnier!) than real names!
+        </p>
+      </div>
+    </section>
+
+    <!-- Step 2: Guided Word & Clue Rows -->
+    <section class="card builder-card no-print" aria-labelledby="step2-heading">
+      <div class="card-header-row">
+        <div>
+          <span class="step-label">Step 2</span>
+          <h2 id="step2-heading">Add Your Family Clues &amp; Answers</h2>
+          <p class="section-desc">
+            Write a plain fact (like <em>"She got stitches on vacation"</em>), then click <strong>✨ Polish Clue</strong> to turn it into a playful crossword clue — or edit it any way you like.
+          </p>
+        </div>
+      </div>
+
+      <!-- Quick Inspiration Prompts -->
+      <div class="inspiration-wrap">
+        <span class="inspiration-label">Quick inspiration (click to add to next empty row):</span>
+        <div class="inspiration-chips" id="inspiration-chips">
+          <button type="button" class="chip" data-prompt="Funniest family trip moment">Funniest family trip moment</button>
+          <button type="button" class="chip" data-prompt="Signature Shabbos dish">Signature Shabbos dish</button>
+          <button type="button" class="chip" data-prompt="Family nickname">Family nickname</button>
+          <button type="button" class="chip" data-prompt="Most likely to be late">Most likely to be late</button>
+          <button type="button" class="chip" data-prompt="Inside joke phrase">Inside joke phrase</button>
+          <button type="button" class="chip" data-prompt="Favorite Chanuka treat">Favorite Chanuka treat</button>
+          <button type="button" class="chip" data-prompt="Pet peeve">Pet peeve</button>
+          <button type="button" class="chip" data-prompt="Catchphrase">Catchphrase</button>
+        </div>
+      </div>
+
+      <!-- Guided Rows Container -->
+      <div class="rows-header" aria-hidden="true">
+        <span>#</span>
+        <span>Answer (1–2 words)</span>
+        <span>Plain Family Fact / Clue</span>
+        <span>Actions</span>
+      </div>
+      <div id="word-rows" class="word-rows"></div>
+
+      <div class="builder-footer-actions">
+        <button type="button" id="btn-add-row" class="btn btn-secondary">
+          + Add Another Word <span id="row-count-badge" class="count-pill">8 / 20</span>
+        </button>
+        <button type="button" id="btn-build-crossword" class="btn btn-primary btn-lg">
+          🧩 Build Crossword
+        </button>
+      </div>
+      <p id="builder-status" class="status-msg" role="status" aria-live="polite"></p>
+    </section>
+
+    <!-- Step 3: Interactive Preview & Print Section -->
+    <section class="card preview-card" id="preview-section" aria-labelledby="preview-heading">
+      <!-- Print-only Header -->
+      <div class="print-only print-header">
+        <div class="print-brand-tag">JUST A MINUTE • CHANUKA EDITION</div>
+        <h1 id="print-title" class="print-title">The Greenstein Family Chanuka Crossword</h1>
+        <div id="print-answer-badge" class="print-answer-badge">ANSWER KEY</div>
+      </div>
+
+      <!-- Screen Toolbar -->
+      <div class="preview-toolbar no-print">
+        <div>
+          <span class="step-label">Step 3</span>
+          <h2 id="preview-heading">Your Printable Crossword</h2>
+          <p id="preview-meta" class="preview-meta">Click "Build Crossword" above to generate your grid.</p>
+        </div>
+        <div class="toolbar-buttons">
+          <button type="button" id="btn-shuffle" class="btn btn-secondary">🔀 Shuffle Layout</button>
+          <button type="button" id="btn-toggle-answers" class="btn btn-secondary">👁️ Show Answers</button>
+          <button type="button" id="btn-print-blank" class="btn btn-primary">🖨️ Print Blank Puzzle</button>
+          <button type="button" id="btn-print-answers" class="btn btn-gold">🔑 Print Answer Key</button>
+          <button type="button" id="btn-copy-link" class="btn btn-ghost">🔗 Copy Shareable Link</button>
+        </div>
+      </div>
+
+      <div id="unplaced-notice" class="unplaced-notice no-print" hidden></div>
+      <div id="share-toast" class="share-toast no-print" role="status" aria-live="polite" hidden></div>
+
+      <!-- Crossword Grid + Editable Clues -->
+      <div class="puzzle-workspace" id="puzzle-workspace">
+        <div class="grid-scroll-wrap">
+          <div id="crossword-grid" class="crossword-grid" role="grid" aria-label="Crossword puzzle grid"></div>
+        </div>
+
+        <div class="clues-columns">
+          <div class="clue-column">
+            <h3>Across</h3>
+            <ul id="clues-across" class="clue-list"></ul>
+          </div>
+          <div class="clue-column">
+            <h3>Down</h3>
+            <ul id="clues-down" class="clue-list"></ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Print-only Footer -->
+      <div class="print-only print-footer">
+        Made with Just a Minute • justamin.com
+      </div>
+    </section>
+
+    <!-- Promo & Community CTAs (Hidden on Print) -->
+    <section class="cta-grid no-print" aria-label="More from Just a Minute">
+      <a href="https://chanuka.justamin.com/" target="_blank" rel="noopener" class="cta-card cta-games">
+        <div class="cta-eyebrow">More Party Ideas</div>
+        <h3>Need more Chanuka party ideas?</h3>
+        <p>Browse our free collection of <strong>100 Chanuka Party Games</strong> — zero-prep favorites for kids, teens, and adults.</p>
+        <span class="cta-action">Browse 100 Chanuka Party Games →</span>
+      </a>
+
+      <a href="https://justamin.com/" target="_blank" rel="noopener" class="cta-card cta-newsletter">
+        <div class="cta-eyebrow">Tuesday Newsletter</div>
+        <h3>Loved this? Get one quick, happy email every Tuesday</h3>
+        <p>Join thousands of readers getting smart shortcuts, seasonal ideas, and printable gems straight to their inbox.</p>
+        <span class="cta-action">Join Just a Minute (Free) →</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <p>Made with warmth by <a href="https://justamin.com/" target="_blank" rel="noopener">Just a Minute</a> • 100% private in your browser</p>
+      <div class="footer-links">
+        <a href="https://chanuka.justamin.com/" target="_blank" rel="noopener">100 Chanuka Games</a>
+        <a href="https://justamin.com/" target="_blank" rel="noopener">Subscribe Free</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
