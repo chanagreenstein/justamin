@@ -15,7 +15,7 @@
   <meta property="og:url" content="https://justamin.com/crossword/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://justamin.com/assets/img/logo-jam-tagline.png" />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
 
@@ -27,7 +27,7 @@
       </a>
       <div class="nav-actions">
         <a class="nav-link" href="https://chanuka.justamin.com/">100 Chanuka Games</a>
-        <a class="btn btn-navy btn-sm" href="#subscribe">Get JAM free</a>
+        <a class="btn btn-navy btn-sm" href="#subscribe">Moms: Get JAM weekly</a>
       </div>
     </div>
   </nav>
@@ -99,18 +99,18 @@
         <ol class="steps-grid">
           <li class="step-card">
             <span class="step-num" aria-hidden="true">01</span>
-            <h3>Name your puzzle</h3>
-            <p>Give it a family title that will print right at the top of the page, like <em>The Cohen Family Chanuka Crossword</em>.</p>
+            <h3>Add your answers &amp; clues</h3>
+            <p>Enter 6 to 20 family words&mdash;people, inside jokes, favorite foods, vacations, memories&mdash;and a short clue for each.</p>
           </li>
           <li class="step-card">
             <span class="step-num" aria-hidden="true">02</span>
-            <h3>Add your answers &amp; clues</h3>
-            <p>Enter 6 to 20 family words&mdash;nicknames, inside jokes, favorite Shabbos dishes&mdash;and a short clue for each.</p>
+            <h3>Generate &amp; tweak</h3>
+            <p>We arrange your crossword automatically. Shuffle the layout or edit any clue right in the preview.</p>
           </li>
           <li class="step-card">
             <span class="step-num" aria-hidden="true">03</span>
-            <h3>Generate &amp; print</h3>
-            <p>We arrange the crossword automatically. Print the blank puzzle for the table and the answer key for yourself.</p>
+            <h3>Print &amp; play</h3>
+            <p>Print a stack of blank puzzles plus the answer key, grab some pens, and enjoy!</p>
           </li>
         </ol>
       </div>
@@ -130,7 +130,7 @@
         <form class="builder-card" id="crosswordForm" novalidate>
           <!-- STEP 1: TITLE -->
           <div class="field-block">
-            <label class="field-label" for="puzzleTitle">1. Puzzle title</label>
+            <label class="field-label" for="puzzleTitle">Puzzle title</label>
             <input
               type="text"
               id="puzzleTitle"
@@ -146,8 +146,8 @@
           <div class="field-block">
             <div class="rows-header">
               <div>
-                <span class="field-label">2. Answers &amp; clues</span>
-                <p class="field-tip">Tip: Use family nicknames or inside jokes instead of obvious names to make it trickier and funnier.</p>
+                <span class="field-label">Answers &amp; clues</span>
+                <p class="field-tip">Tip: Want to make it trickier? Use nicknames or inside jokes as answers instead of obvious names.</p>
               </div>
               <span class="row-count" id="rowCount" aria-live="polite">0 words ready</span>
             </div>
@@ -157,7 +157,7 @@
               <summary class="ideas-summary">
                 <span class="ideas-summary-text">
                   <strong>Need clue ideas?</strong>
-                  <span class="ideas-sub">Click any starter to drop it into your next empty clue box.</span>
+                  <span class="ideas-sub">Click any clue to add it to your puzzle, then customize.</span>
                 </span>
                 <span class="chev" aria-hidden="true">
                   <svg viewBox="0 0 16 16"><path d="M4 6l4 4 4-4"/></svg>
@@ -253,19 +253,13 @@
       </div>
     </section>
 
-    <!-- CROSS-LINK TO 100 CHANUKA PARTY GAMES -->
-    <section class="crosslink-section no-print" aria-label="100 Chanuka Party Games">
-      <div class="wrap">
-        <aside class="feature-card">
-          <span class="feature-tag">More for Chanuka</span>
-          <div class="feature-body">
-            <h3>Need more ideas for your party?</h3>
-            <p>Browse <strong>100 Chanuka Party Games</strong>&mdash;tell us who&rsquo;s coming and how much prep you want, and we&rsquo;ll give you the five best fits, plus 16 free printables.</p>
-          </div>
-          <div class="feature-cta">
-            <a class="btn btn-navy btn-sm" href="https://chanuka.justamin.com/">Explore 100 games &rsaquo;</a>
-          </div>
-        </aside>
+    <!-- 100 CHANUKA PARTY GAMES SLIM FULL-WIDTH BANNER -->
+    <section class="games-banner no-print" aria-label="100 Chanuka Party Games">
+      <div class="wrap games-banner-inner">
+        <p class="games-banner-text">
+          Browse <strong>100 Chanuka Party Games</strong> (including 16 free printables)&mdash;tell us who&rsquo;s coming and how much prep you want, and we&rsquo;ll give you the five best fits.
+        </p>
+        <a class="btn btn-navy btn-sm games-banner-cta" href="https://chanuka.justamin.com/">Explore 100 games &rsaquo;</a>
       </div>
     </section>
 
@@ -275,8 +269,9 @@
         <p class="subbar-text"><span class="script">Liking this?</span> Get our weekly email for moms every Tuesday.</p>
         <div class="form-slot" id="signupSlot">
           <form class="signup" onsubmit="return false">
-            <input type="text" placeholder="First name" aria-label="First name" />
-            <input type="email" placeholder="Email" aria-label="Email address" />
+            <input type="text" class="signup-name" placeholder="First name" aria-label="First name" />
+            <input type="text" class="signup-name" placeholder="Last name" aria-label="Last name" />
+            <input type="email" class="signup-email" placeholder="Email" aria-label="Email address" />
             <button class="btn btn-navy" type="submit">Sign me up &rsaquo;</button>
           </form>
         </div>
@@ -297,7 +292,6 @@
 
   <footer class="footer no-print">
     <div class="wrap">
-      <p class="foot-note">We hope this adds a few good laughs to your table! Print a stack, grab some pens, and enjoy.</p>
       <img src="https://chanuka.justamin.com/assets/jam-logo-horizontal.png" alt="Just a Minute" />
       <p>The weekly email for busy, frum moms who have&hellip; just a minute.</p>
       <p class="small">
@@ -311,7 +305,7 @@
   <script>
     window.BEEHIIV_FORM_ID = "a0a7d10f-8a0b-4bc8-9909-b911c4625f93";
   </script>
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
   <script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
 </body>
 </html>
