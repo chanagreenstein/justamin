@@ -665,7 +665,9 @@
     previewTitleDisplay.textContent = title;
 
     const placedCount = result.across.length + result.down.length;
-    previewMeta.textContent = `${placedCount} words placed · ${result.intersections} intersections · ${result.cols}×${result.rows} grid`;
+    const wordLabel = placedCount === 1 ? "word" : "words";
+    const intLabel = result.intersections === 1 ? "intersection" : "intersections";
+    previewMeta.textContent = `${placedCount} ${wordLabel} placed · ${result.intersections} ${intLabel} · ${result.cols}×${result.rows} grid`;
 
     if (result.unplaced.length > 0) {
       const names = result.unplaced.map((u) => u.rawAnswer || u.clean).join(", ");
