@@ -136,7 +136,7 @@ a {
   letter-spacing: 0.11em;
   text-transform: uppercase;
   text-decoration: none;
-  border-radius: 10px;
+  border-radius: 4px;
   padding: 17px 26px 15px;
   border: 1.5px solid transparent;
   cursor: pointer;
@@ -178,7 +178,7 @@ a {
   color: var(--navy);
   background: #fff;
   border: 1.5px solid var(--line);
-  border-radius: 999px;
+  border-radius: 4px;
   padding: 12px 18px 10px;
   cursor: pointer;
   transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
@@ -352,11 +352,13 @@ a {
   gap: 20px;
 }
 
+/* Editorial top-ruled columns */
 .step-card {
-  background: var(--off);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 24px 24px 22px;
+  background: transparent;
+  border: 0;
+  border-top: 2px solid var(--navy);
+  border-radius: 0;
+  padding: 18px 0 4px;
 }
 
 .step-num {
@@ -401,9 +403,9 @@ a {
 .builder-card {
   background: #fff;
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 2px;
   padding: 32px;
-  box-shadow: 0 12px 32px -24px rgba(19, 60, 85, 0.25);
+  box-shadow: none;
 }
 
 .field-block + .field-block {
@@ -454,7 +456,7 @@ a {
   color: var(--navy);
   background: #fff;
   border: 1.5px solid var(--line);
-  border-radius: 10px;
+  border-radius: 3px;
   padding: 13px 16px;
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
@@ -640,7 +642,7 @@ a {
 .unplaced-notice {
   background: #fff;
   border: 1px solid var(--gold);
-  border-radius: 12px;
+  border-radius: 3px;
   padding: 14px 18px;
   margin-bottom: 20px;
   font-size: 15px;
@@ -654,9 +656,9 @@ a {
 .puzzle-sheet {
   background: #fff;
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 2px;
   padding: clamp(24px, 4vw, 44px);
-  box-shadow: 0 14px 36px -24px rgba(19, 60, 85, 0.25);
+  box-shadow: none;
 }
 
 .sheet-header {
@@ -828,52 +830,36 @@ a {
   color: var(--mauve);
 }
 
-/* Cross-link Feature Card (matches sponsor/feature card on chanuka.justamin.com) */
-.crosslink-section {
-  background: #fff;
-  padding: clamp(40px, 5vw, 60px) 0;
-}
-
-.feature-card {
-  position: relative;
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 18px 28px;
-  align-items: center;
+/* Slim Full-Width 100 Chanuka Party Games Banner */
+.games-banner {
   background: var(--off);
-  border: 1.5px solid var(--gold);
-  border-radius: 16px;
-  padding: 26px 28px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 22px 0;
 }
 
-.feature-tag {
-  position: absolute;
-  top: -10px;
-  left: 22px;
-  background: #fff;
-  padding: 0 10px;
-  font: 700 11px/20px var(--caps);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--gold-dk);
+.games-banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
 }
 
-.feature-body h3 {
-  font: 700 22px/1.25 var(--body);
-  margin: 0 0 6px;
-  color: var(--navy);
-}
-
-.feature-body p {
+.games-banner-text {
   margin: 0;
   font-size: 16px;
-  line-height: 1.55;
+  line-height: 1.5;
   color: var(--mauve);
-  max-width: 56ch;
+  max-width: 68ch;
 }
 
-.feature-body strong {
+.games-banner-text strong {
   color: var(--navy);
+}
+
+.games-banner-cta {
+  flex: none;
+  white-space: nowrap;
 }
 
 /* Subscribe Bar + Proof + Footer (exact from chanuka.justamin.com) */
@@ -908,23 +894,34 @@ a {
 
 .form-slot {
   flex: 1 1 auto;
-  max-width: 620px;
+  max-width: 720px;
+  min-width: 0;
 }
 
 .signup {
   display: flex;
   gap: 8px;
+  flex-wrap: nowrap;
+  align-items: stretch;
 }
 
 .signup input {
-  flex: 1;
+  flex: 1 1 0;
   min-width: 0;
-  font: 400 17px var(--body);
+  font: 400 15px var(--body);
   color: var(--navy);
   border: 0;
-  border-radius: 10px;
-  padding: 15px 16px;
+  border-radius: 3px;
+  padding: 14px 12px;
   background: #fff;
+}
+
+.signup input.signup-name {
+  flex: 0.85 1 0;
+}
+
+.signup input.signup-email {
+  flex: 1.35 1 0;
 }
 
 .signup .btn {
@@ -977,13 +974,6 @@ a {
   color: var(--mauve);
 }
 
-.foot-note {
-  font-style: italic;
-  color: var(--navy);
-  margin: 0 auto 28px !important;
-  max-width: 34em;
-}
-
 .footer img {
   height: 38px;
   width: auto;
@@ -1003,7 +993,7 @@ a {
 }
 
 /* Responsive */
-@media (max-width: 1140px) {
+@media (max-width: 1220px) {
   .subbar-inner {
     flex-wrap: wrap;
     justify-content: center;
@@ -1029,8 +1019,9 @@ a {
   .steps-grid {
     grid-template-columns: 1fr;
   }
-  .feature-card {
-    grid-template-columns: 1fr;
+  .games-banner-inner {
+    flex-direction: column;
+    align-items: flex-start;
   }
   .clues-columns {
     grid-template-columns: 1fr;
@@ -1260,15 +1251,15 @@ a {
 .ideas-drawer {
   background: var(--off);
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 3px;
   margin-bottom: 20px;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  transition: border-color 0.2s ease;
 }
 
 .ideas-drawer[open] {
   background: #fff;
   border-color: var(--mauve);
-  box-shadow: 0 10px 24px -20px rgba(19, 60, 85, 0.35);
+  box-shadow: none;
 }
 
 .ideas-summary {
@@ -1357,7 +1348,7 @@ a {
   color: var(--mauve);
   background: var(--off);
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 3px;
   padding: 8px 14px 7px;
   cursor: pointer;
   transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
@@ -1385,7 +1376,7 @@ a {
   color: var(--navy);
   background: var(--lav-soft);
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: 3px;
   padding: 7px 12px;
   cursor: pointer;
   text-align: left;
