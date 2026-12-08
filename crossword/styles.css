@@ -639,6 +639,15 @@ a {
   gap: 10px;
 }
 
+.preview-print-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
 .unplaced-notice {
   background: #fff;
   border: 1px solid var(--gold);
@@ -942,29 +951,30 @@ a {
   display: block;
 }
 
-.proof {
-  background: var(--off);
-  border-bottom: 1px solid var(--line);
+.subbar-proof {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
   text-align: center;
-  padding: 24px 0 26px;
 }
 
 .join {
-  color: var(--navy);
+  color: #fff;
   margin: 0;
-  font-size: 17px;
+  font-size: 16px;
+  font-weight: 500;
 }
 
 .quotes {
   list-style: none;
   padding: 0;
-  margin: 12px 0 0;
+  margin: 10px 0 0;
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 8px 34px;
-  color: var(--mauve);
-  font-size: 15px;
+  gap: 8px 32px;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 14.5px;
 }
 
 .footer {
@@ -1090,8 +1100,11 @@ a {
     padding-left: 0;
   }
   .preview-actions .btn,
-  .preview-actions .pill-btn {
+  .preview-actions .pill-btn,
+  .preview-print-bar .btn,
+  .preview-print-bar .pill-btn {
     flex: 1 1 auto;
+    justify-content: center;
   }
   .signup {
     flex-direction: column;
