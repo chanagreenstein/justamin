@@ -15,7 +15,7 @@
   <meta property="og:url" content="https://justamin.com/crossword/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://justamin.com/assets/img/logo-jam-tagline.png" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
 
@@ -209,11 +209,8 @@
             <p class="preview-meta" id="previewMeta"></p>
           </div>
           <div class="preview-actions">
-            <button type="button" class="btn btn-navy btn-sm" id="printBlankBtn">Print blank puzzle</button>
-            <button type="button" class="btn btn-outline btn-sm" id="printKeyBtn">Print answer key</button>
             <button type="button" class="pill-btn" id="shuffleBtn">Shuffle layout</button>
             <button type="button" class="pill-btn" id="toggleAnswersBtn" aria-pressed="false">Show answers</button>
-            <button type="button" class="pill-btn" id="shareLinkBtn">Copy share link</button>
           </div>
         </div>
 
@@ -250,6 +247,12 @@
 
           <p class="sheet-credit">Made with Just a Minute &middot; justamin.com</p>
         </div>
+
+        <div class="preview-print-bar no-print">
+          <button type="button" class="btn btn-navy" id="printBlankBtn">Print blank puzzle</button>
+          <button type="button" class="btn btn-outline" id="printKeyBtn">Print answer key</button>
+          <button type="button" class="pill-btn" id="shareLinkBtn">Copy share link</button>
+        </div>
       </div>
     </section>
 
@@ -257,36 +260,36 @@
     <section class="games-banner no-print" aria-label="100 Chanuka Party Games">
       <div class="wrap games-banner-inner">
         <p class="games-banner-text">
-          Browse <strong>100 Chanuka Party Games</strong> (including 16 free printables)&mdash;tell us who&rsquo;s coming and how much prep you want, and we&rsquo;ll give you the five best fits.
+          <strong>Looking for more?</strong> Browse 100 Chanuka Party Games (including 16 free printables)&mdash;tell us who&rsquo;s coming and how much prep you want, and we&rsquo;ll give you the five best fits.
         </p>
         <a class="btn btn-navy btn-sm games-banner-cta" href="https://chanuka.justamin.com/">Explore 100 games &rsaquo;</a>
       </div>
     </section>
 
-    <!-- SUBSCRIBE BAR (EXACT FROM CHANUKA.JUSTAMIN.COM) -->
+    <!-- SUBSCRIBE BAR + SOCIAL PROOF UNIFIED -->
     <section class="subbar no-print" id="subscribe">
-      <div class="wrap subbar-inner">
-        <p class="subbar-text"><span class="script">Liking this?</span> Get our weekly email for moms every Tuesday.</p>
-        <div class="form-slot" id="signupSlot">
-          <form class="signup" onsubmit="return false">
-            <input type="text" class="signup-name" placeholder="First name" aria-label="First name" />
-            <input type="text" class="signup-name" placeholder="Last name" aria-label="Last name" />
-            <input type="email" class="signup-email" placeholder="Email" aria-label="Email address" />
-            <button class="btn btn-navy" type="submit">Sign me up &rsaquo;</button>
-          </form>
+      <div class="wrap">
+        <div class="subbar-inner">
+          <p class="subbar-text"><span class="script">Liking this?</span> Get our weekly email for moms every Tuesday.</p>
+          <div class="form-slot" id="signupSlot">
+            <form class="signup" onsubmit="return false">
+              <input type="text" class="signup-name" placeholder="First name" aria-label="First name" />
+              <input type="text" class="signup-name" placeholder="Last name" aria-label="Last name" />
+              <input type="email" class="signup-email" placeholder="Email" aria-label="Email address" />
+              <button class="btn btn-navy" type="submit">Sign me up &rsaquo;</button>
+            </form>
+          </div>
+        </div>
+        <div class="subbar-proof">
+          <p class="join">Join 6,800+ frum moms who look forward to JAM every Tuesday.</p>
+          <ul class="quotes">
+            <li>&ldquo;Always a highlight&rdquo;</li>
+            <li>&ldquo;Seriously takes one minute to read through.&rdquo;</li>
+            <li>&ldquo;They are GOLD and so validating!&rdquo;</li>
+          </ul>
         </div>
       </div>
     </section>
-    <div class="proof no-print">
-      <div class="wrap">
-        <p class="join">Join 6,800+ frum moms who look forward to JAM every Tuesday.</p>
-        <ul class="quotes">
-          <li>&ldquo;Always a highlight&rdquo;</li>
-          <li>&ldquo;Seriously takes one minute to read through.&rdquo;</li>
-          <li>&ldquo;They are GOLD and so validating!&rdquo;</li>
-        </ul>
-      </div>
-    </div>
 
   </main>
 
@@ -305,7 +308,7 @@
   <script>
     window.BEEHIIV_FORM_ID = "a0a7d10f-8a0b-4bc8-9909-b911c4625f93";
   </script>
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=4"></script>
   <script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
 </body>
 </html>
